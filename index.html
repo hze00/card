@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday!</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+  <div class="card-wrapper" onclick="nextPage()">
+    <!-- Page 1: Cover -->
+    <div class="page active" id="page1">
+      <h1>🎉 Happy Birthday! 🎉</h1>
+      <p>Tap anywhere to turn the page 👉</p>
+    </div>
+
+    <!-- Page 2: Photo / Memories -->
+    <div class="page" id="page2">
+      <h2>Best Memories 📸</h2>
+      <div class="photo-frame">
+        <p>📷 Place your photo here</p>
+      </div>
+      <p class="caption">Another year of amazing adventures!</p>
+    </div>
+
+    <!-- Page 3: Final Wish & Confetti -->
+    <div class="page" id="page3">
+      <h2>Wishing You the Best! 🎂</h2>
+      <p>May your special day be full of joy, laughter, and lots of cake!</p>
+      <p class="signature">- With love, [Your Name]</p>
+      <p class="tap-hint">Tap to restart 🔄</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
